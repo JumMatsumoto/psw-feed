@@ -9,6 +9,25 @@
     <item>
       <title>価格.com値下がり: AMD Ryzen 7 9800X3D BOX</title>
       <link>https://kakaku.com/item/K0001661801/</link>
+      <guid isPermaLink="false">9980478f6de86837</guid>
+      <pubDate>Sun, 06 Dec 2026 05:09:49 +0900</pubDate>
+      <category>kakaku_drop</category>
+      <description>AMD Ryzen 7 9800X3D BOX
+前回 54,462円 → 今回 54,380円（-82円）
+最安ショップ: ＧＩＧＡ
+https://kakaku.com/item/K0001661801/</description>
+    </item>
+    <item>
+      <title>セールページ取得失敗: アーク</title>
+      <link>https://www.ark-pc.co.jp/special/</link>
+      <guid isPermaLink="false">e71fc9f36be5a110</guid>
+      <pubDate>Sun, 06 Dec 2026 05:09:49 +0900</pubDate>
+      <category>fetch_error</category>
+      <description>ページを取得できませんでした（HTTP 403）。更新検知用の履歴は変更していません。</description>
+    </item>
+    <item>
+      <title>価格.com値下がり: AMD Ryzen 7 9800X3D BOX</title>
+      <link>https://kakaku.com/item/K0001661801/</link>
       <guid isPermaLink="false">dce32e464d591a3d</guid>
       <pubDate>Sat, 05 Dec 2026 15:58:52 +0900</pubDate>
       <category>kakaku_drop</category>
@@ -891,14 +910,6 @@ https://www.dospara.co.jp/campaign-list
 前回 60,117円 → 今回 60,084円（-33円）
 最安ショップ: 携帯空間
 https://kakaku.com/item/K0001661801/</description>
-    </item>
-    <item>
-      <title>セールページ取得失敗: アーク</title>
-      <link>https://www.ark-pc.co.jp/special/</link>
-      <guid isPermaLink="false">e71fc9f36be5a110</guid>
-      <pubDate>Sun, 22 Nov 2026 14:59:00 +0900</pubDate>
-      <category>fetch_error</category>
-      <description>ページを取得できませんでした（HTTP 403）。更新検知用の履歴は変更していません。</description>
     </item>
     <item>
       <title>価格.com値下がり: AMD Ryzen 7 9800X3D BOX</title>
@@ -2238,33 +2249,6 @@ https://www.pc-koubou.jp/pc/sale_portal.php
 - BTOパソコンのセール・キャンペーン情報
 - 自作PCパーツ・周辺機器のセール・キャンペーン情報
 - パソコン・PCパーツ・周辺機器・中古パソコン対象のキャンペーン情報</description>
-    </item>
-    <item>
-      <title>セールページ更新: ドスパラ</title>
-      <link>https://www.dospara.co.jp/campaign-list</link>
-      <guid isPermaLink="false">501426304293bf28</guid>
-      <pubDate>Fri, 30 Oct 2026 21:30:50 +0900</pubDate>
-      <category>sale_page_changed</category>
-      <description>ドスパラ
-https://www.dospara.co.jp/campaign-list
-
-見出し:
-- セール・キャンペーン / 特集 一覧
-- セール・キャンペーン情報
-- ポイントキャンペーン
-- 注目のパソコンセール・キャンペーン・特集
-- パソコン
-- ゲーミングPC
-- クリエイター向けPC
-- ビジネスPC
-- パーツ周辺機器セール・キャンペーン開催中 !!
-- パーツ
-- 周辺機器
-- 中古販売買取セール・キャンペーン開催中 !!
-- 中古販売
-- 中古買取
-- ドスパラとは？
-- ドスパラが選ばれる理由</description>
     </item>
   </channel>
 </rss>
