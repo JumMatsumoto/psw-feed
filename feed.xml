@@ -7,6 +7,17 @@
     <language>ja</language>
     <atom:link href="https://jummatsumoto.github.io/psw-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>価格.com値下がり: AMD Ryzen 7 9800X3D BOX</title>
+      <link>https://kakaku.com/item/K0001661801/</link>
+      <guid isPermaLink="false">f3fb7ec367d554c2</guid>
+      <pubDate>Wed, 16 Dec 2026 14:45:35 +0900</pubDate>
+      <category>kakaku_drop</category>
+      <description>AMD Ryzen 7 9800X3D BOX
+前回 59,621円 → 今回 59,234円（-387円）
+最安ショップ: ディーライズ
+https://kakaku.com/item/K0001661801/</description>
+    </item>
+    <item>
       <title>価格.com値下がり: Palit GeForce RTX 5070 Infinity 3 12GB（ドスパラ限定）</title>
       <link>https://kakaku.com/item/K0001683735/</link>
       <guid isPermaLink="false">4bfd8b6ae32ad4f6</guid>
@@ -2222,17 +2233,6 @@ https://www.ark-pc.co.jp/special/
 - arkhive x CORSAIRアライアンスモデル特設サイト
 - 『ストリートファイター6』推奨パソコン
 - Fnatic Gear 特設ページ</description>
-    </item>
-    <item>
-      <title>価格.com値下がり: AMD Ryzen 7 9800X3D BOX</title>
-      <link>https://kakaku.com/item/K0001661801/</link>
-      <guid isPermaLink="false">5d52c099e0e89be3</guid>
-      <pubDate>Thu, 05 Nov 2026 14:58:59 +0900</pubDate>
-      <category>kakaku_drop</category>
-      <description>AMD Ryzen 7 9800X3D BOX
-前回 60,622円 → 今回 60,250円（-372円）
-最安ショップ: ECJOY!
-https://kakaku.com/item/K0001661801/</description>
     </item>
   </channel>
 </rss>
