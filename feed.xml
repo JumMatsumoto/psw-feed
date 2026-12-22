@@ -7,6 +7,14 @@
     <language>ja</language>
     <atom:link href="https://jummatsumoto.github.io/psw-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>価格.com解析失敗: Palit GeForce RTX 5070 Infinity 3 12GB（ドスパラ限定）</title>
+      <link>https://kakaku.com/item/K0001683735/</link>
+      <guid isPermaLink="false">bcb03ad146a4f596</guid>
+      <pubDate>Tue, 22 Dec 2026 09:15:58 +0900</pubDate>
+      <category>fetch_error</category>
+      <description>最安価格をページから読み取れませんでした。セレクタ変更の可能性があります。履歴の最安値は更新していません。</description>
+    </item>
+    <item>
       <title>価格.com値下がり: AMD Ryzen 7 9800X3D BOX</title>
       <link>https://kakaku.com/item/K0001661801/</link>
       <guid isPermaLink="false">d23e26e2294e89f6</guid>
@@ -2094,33 +2102,6 @@ https://www.ark-pc.co.jp/special/
 - arkhive x CORSAIRアライアンスモデル特設サイト
 - 『ストリートファイター6』推奨パソコン
 - GIGABYTE ノートシリーズ</description>
-    </item>
-    <item>
-      <title>セールページ更新: ドスパラ</title>
-      <link>https://www.dospara.co.jp/campaign-list</link>
-      <guid isPermaLink="false">524bf4ed0b318f8f</guid>
-      <pubDate>Tue, 10 Nov 2026 00:45:13 +0900</pubDate>
-      <category>sale_page_changed</category>
-      <description>ドスパラ
-https://www.dospara.co.jp/campaign-list
-
-見出し:
-- セール・キャンペーン / 特集 一覧
-- セール・キャンペーン情報
-- ポイントキャンペーン
-- 注目のパソコンセール・キャンペーン・特集
-- パソコン
-- ゲーミングPC
-- クリエイター向けPC
-- ビジネスPC
-- パーツ周辺機器セール・キャンペーン開催中 !!
-- パーツ
-- 周辺機器
-- 中古販売買取セール・キャンペーン開催中 !!
-- 中古販売
-- 中古買取
-- ドスパラとは？
-- ドスパラが選ばれる理由</description>
     </item>
   </channel>
 </rss>
